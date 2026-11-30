@@ -8,7 +8,7 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "streamlit",
+    "streamlit >= 1.67.0",
     "pandas",
     "numpy",
     "plotly",
@@ -16,15 +16,15 @@ dependencies = [
     "scipy",
     "statsmodels",
     "playwright",
-    "requests",
+    "requests >= 2.34.2",
     "google-generativeai",
     "groq",
     "gitpython >= 3.2.1", # Security fix for GitPython vulnerabilities
-    "cryptography >= 46.0.7", # Security fix for CVE-2024-41126
+    "cryptography >= 50.0.2", # Security fix for CVE-2024-41126 & 2026 advisories
     "pillow >= 13.0.0", # Security fix for Pillow critical vulnerabilities
-    "certifi >= 2026.10.23", # Security fix for Certifi root certificate vulnerability
-    "filelock >= 4.2.10", # Security fix for filelock
-    "virtualenv >= 21.15.6", # Security fix for virtualenv
+    "certifi >= 2026.11.20", # Security fix for Certifi root certificate vulnerability
+    "filelock >= 4.3.2", # Security fix for filelock
+    "virtualenv >= 21.15.14", # Security fix for virtualenv
     "pyasn1 >= 0.6.5" # Security fix for pyasn1 vulnerability (Dependabot alert #126)
 ]
 
